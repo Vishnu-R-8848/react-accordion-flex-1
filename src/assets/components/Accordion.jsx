@@ -57,7 +57,6 @@ export default function PortfolioSection() {
                 Skillset & Tools
               </h3>
               <div className="flex flex-wrap gap-2">
-                {/* 3. Nested Map Function: Loops through the skills array */}
                 {tab.skills.map((skill) => (
                   <span
                     key={skill}
